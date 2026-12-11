@@ -25,6 +25,7 @@
 - The old `users` table is an archive. Login reads `customers` or `staff`.
 - CORS is in `CorsConfig` for localhost, 127.0.0.1, 192.168.*, and 10.* on `/api/**`.
 - Share URL on Wi-Fi "Stark Digital AP": `http://192.168.30.4:5173/`. Vite listens on 0.0.0.0:5173 and Spring Boot on 0.0.0.0:8080. Confirmed both respond on that IP. Firewall rules for 5173 and 8080 were not added because the admin prompt was canceled.
+- Git: parent repo branch `dev` is pushed to `https://github.com/ShreyashStark/Vibeathon/tree/dev`. `application.properties` stays local (password). The inner `Vibeathon/` folder is its own repo on `main` and is not part of that commit.
 - `api.js` calls `http://${window.location.hostname}:8080`, so another device uses this PC's backend.
 - Same Wi-Fi only. Windows Firewall default inbound is Block. Allow Node.js and Java on Private networks if other devices cannot connect.
 - After login, `WelcomePage` still calls `GET /api/hello`.
