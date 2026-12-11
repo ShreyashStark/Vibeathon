@@ -1,0 +1,12 @@
+{
+  "name": "vibeathon-workspace",
+  "private": true,
+  "description": "Tooling for 90-minute Vibeathon (MCP verify + Playwright browsers). App scaffold comes later.",
+  "scripts": {
+    "verify:setup": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/verify-setup.ps1",
+    "playwright:install": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0"
+  }
+}

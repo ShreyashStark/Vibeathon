@@ -1,0 +1,46 @@
+---
+description: 90-minute Vibeathon — agent mode, stack, and hackathon priorities
+alwaysApply: true
+---
+
+# 90-Minute Vibeathon
+
+- **Editor:** Cursor **Agent** with **Grok** for coding and reasoning.
+- **Stack:** React + Vite + JavaScript; styling with Tailwind CSS or modern CSS; backend/data via **Supabase** (Auth + PostgreSQL). Git for version control.
+- **Goal:** Working **MVP** from the problem statement — not extra features.
+- Create and edit project files, run commands, fix errors; explain important steps briefly.
+
+## Before coding
+
+1. Read the problem statement; name target users and must-have features.
+2. Write a short implementation plan (fits ~15 min planning window).
+3. Avoid new libraries unless required; never put secrets (`service_role`, PATs) in frontend code — use `VITE_*` public keys only.
+
+## While building
+
+- Responsive, professional UI; reusable React components.
+- Forms and buttons must work (validation, errors, loading, empty, success states).
+- Connect Supabase only when persistence/auth is required; use realistic sample data.
+- No placeholder “TODO” behavior in the demo path.
+
+## Time boxes (minutes)
+
+| Phase | Window |
+|-------|--------|
+| Planning + UI | 0–15 |
+| Core dev | 15–45 |
+| Functionality | 45–65 |
+| Test + fixes | 65–80 |
+| Demo prep | 80–90 |
+
+## Before submission
+
+- App runs; main user journey works; critical bugs fixed.
+- Test main journey with **Playwright** (MCP or `@playwright/test`).
+- Prepare a short explanation and live demo.
+
+## MCP tools
+
+- **context7** — up-to-date library/docs lookups.
+- **playwright** — browser testing and user-journey checks.
+- **supabase** — projects, schema, config (requires `SUPABASE_ACCESS_TOKEN` in project `.env`).

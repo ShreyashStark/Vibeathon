@@ -1,0 +1,81 @@
+{
+  "project": {
+    "name": "90-Minute Vibeathon Setup",
+    "description": "Beginner-friendly AI-powered hackathon development environment",
+    "developer_level": "Beginner",
+    "time_limit_minutes": 90
+  },
+  "ai": {
+    "editor": "Cursor",
+    "mode": "Agent",
+    "model": "Grok",
+    "instructions": [
+      "Use Grok for coding and reasoning.",
+      "Build applications from problem statements.",
+      "Prefer working MVP over unnecessary features.",
+      "Create and modify project files when required.",
+      "Run commands and fix errors.",
+      "Explain important steps briefly."
+    ]
+  },
+  "technology": {
+    "frontend": "React",
+    "build_tool": "Vite",
+    "language": "JavaScript",
+    "styling": "Tailwind CSS or modern CSS",
+    "backend": "Supabase",
+    "database": "PostgreSQL",
+    "authentication": "Supabase Auth",
+    "version_control": "Git"
+  },
+  "mcp_servers": {
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "supabase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--access-token",
+        "YOUR_SUPABASE_ACCESS_TOKEN"
+      ]
+    }
+  },
+  "development_rules": [
+    "Analyze the problem statement before coding.",
+    "Identify target users and essential features.",
+    "Create a simple implementation plan.",
+    "Build a professional responsive UI.",
+    "Use reusable React components.",
+    "Implement functional buttons and forms.",
+    "Connect Supabase when persistent storage is required.",
+    "Use realistic sample data.",
+    "Implement validation and error handling.",
+    "Include loading, empty and success states.",
+    "Avoid unnecessary dependencies.",
+    "Do not leave placeholder functionality.",
+    "Do not expose secret keys in frontend code.",
+    "Test the main user journey using Playwright.",
+    "Fix critical errors before submission."
+  ],
+  "time_management": {
+    "planning_and_ui": "0-15 minutes",
+    "core_development": "15-45 minutes",
+    "functionality": "45-65 minutes",
+    "testing_and_fixes": "65-80 minutes",
+    "final_demo": "80-90 minutes"
+  },
+  "final_requirements": [
+    "Application must run successfully.",
+    "Main workflow must work.",
+    "Responsive UI must be implemented.",
+    "Critical bugs must be fixed.",
+    "Prepare a short project explanation.",
+    "Prepare a working demonstration."
+  ]
+}

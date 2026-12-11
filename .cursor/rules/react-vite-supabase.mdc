@@ -1,0 +1,19 @@
+---
+description: React + Vite + Supabase patterns for Vibeathon apps
+globs: "**/*.{jsx,js,css}"
+alwaysApply: false
+---
+
+# React + Vite + Supabase
+
+- Functional components; colocate small helpers; one component per file when it helps clarity.
+- Env: `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in `.env` (see `.env.example`). Never commit `.env`.
+- Initialize Supabase client once (e.g. `src/lib/supabase.js`); use Auth + RLS-friendly queries.
+- UI states: loading spinners/skeletons, empty messages, inline errors, success feedback.
+- Keep CSS simple: Tailwind utility classes or a small `index.css` design token set.
+
+```javascript
+// Frontend env (Vite) — safe to expose in the browser
+const url = import.meta.env.VITE_SUPABASE_URL;
+const anonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
+```
